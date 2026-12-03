@@ -1,4 +1,4 @@
-# Nuclear geometry and NPC mechanics: standalone notebook workflows
+# Nuclear geometry and NPC mechanics
 
 This folder contains the analysis code for Main Figures 1–4 and Supplementary Figures S1–S6. It is organized like the working Jupyter analyses: open a figure folder, edit the `DATA_ROOT` value at the top of a notebook, and run the numbered notebooks from top to bottom.
 
