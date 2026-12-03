@@ -2,7 +2,9 @@
 
 This folder contains the analysis code for Main Figures 1–4 and Supplementary Figures S1–S6. It is organized like the working Jupyter analyses: open a figure folder, edit the `DATA_ROOT` value at the top of a notebook, and run the numbered notebooks from top to bottom.
 
-The folder contains **50 files in total**: 30 notebooks, 19 visible helper modules, and this README. No raw images, cached numerical arrays, rendered panels, or notebook outputs are included.
+The folder contains **50 files in total**: 30 notebooks, 19 visible helper modules, and this README. No raw images, cached numerical arrays, rendered panels, or notebook outputs are included. 
+
+ **Repository status **: The original analysis code has been reorganized with assistance from a large language model (LLM) to improve readability for researchers unfamiliar with the codebase. From 4–11 December 2026, we plan to manually review the reorganized code, improve function documentation, and simplify the file structure where appropriate.
 
 ## What “standalone” means here
 
